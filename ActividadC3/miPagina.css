@@ -1,10 +1,10 @@
 p {
-    font-weight: bold;
     margin: 0;
     margin-bottom: 10px;
 }
 
 .listado-productos {
+    padding: 15px 0;
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
@@ -23,6 +23,7 @@ p {
     margin: 5px;
 }
 
+
 .actividadC1_ud4, .destacado {
     border: 1px solid black;
     padding: 0 15px 15px;
@@ -30,6 +31,9 @@ p {
 
 .actividadC1_ud4 {
     background-color: rgb(228, 213, 240);
+    width: 650px;
+    margin-top: 10px;
+    height: 200px;
 }
 
 button {
@@ -38,4 +42,50 @@ button {
 
 .destacado {
     background-color: aqua;
+}
+
+#cuadrado {
+    border: 1px solid black;
+    width: 85px;
+    height: 85px;
+    text-align: center;
+    align-content: center;
+    margin: 10px 0;
+    background-color: white;
+}
+
+.actividadesUD4 {
+    padding: 0 15px 15px;
+    border: 1px solid black;
+    width: 650px;
+    background-color: rgb(228, 213, 240);
+}
+
+#c2_ud4 {
+    height: 320px;
+}
+
+.menu {
+    display: none;
+    padding: 10px 0;
+    background-color: white;
+    border: 1px solid black;
+    height: 100px;
+    padding: 10px 10px;
+}
+
+.menu a {
+    color: black;
+}
+
+.menu.abierto {
+    display: block;
+}
+
+#c4_ud4 {
+    min-height: 180px;
+}
+
+details p {
+    color: rgb(107, 124, 181);
 }
