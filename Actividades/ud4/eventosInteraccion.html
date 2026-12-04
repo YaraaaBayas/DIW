@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Actividad C2+C3+C4 - UD4</title>
+    <link rel="stylesheet" href="../estilosGenerales.css">
+    <link rel="stylesheet" href="estilos/eventosInteracciones.css">
+</head>
+<body>
+    <div class="contenedor">
+        <header>
+            <div class="encabezado-header-izq">
+                <img src="../mi_logo.webp" class="logo">
+                <h1>Mi página web</h1>
+            </div>
+            <div class="encabezado-header-der">
+                <div><a href="https://www.elmundo.es/">El Mundo</a></div>
+                <div><a href="https://elpais.com/">El País</a></div>
+                <div><a href="https://okdiario.com/">Ok Diario</a></div>
+                <div><a href="https://www.europapress.es/">Europa Press</a></div>
+            </div>
+        </header>
+
+        <aside class="lateral">
+            <h3>Menú lateral</h3>
+            <ul>
+                <li><a href="../miPagina.html"> > Volver a la página principal</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <div class="listado-productos">
+                <div class="producto"><p>Producto 1</p></div>
+                <div class="producto"><p>Producto 2</p></div>
+                <div class="producto"><p>Producto 3</p></div>
+                <div class="producto"><p>Producto 4</p></div>
+                <div class="producto"><p>Producto 5</p></div>
+                <div class="producto"><p>Producto 6</p></div>
+                <div class="producto"><p>Producto 7</p></div>
+                <div class="producto"><p>Producto 8</p></div>
+                <div class="producto"><p>Producto 9</p></div>
+                <div class="producto"><p>Producto 10</p></div>
+                <div class="producto"><p>Producto 11</p></div>
+                <div class="producto"><p>Producto 12</p></div>
+            </div>
+
+            <hr>
+            <div class="actividadC1_ud4">
+                <h2>Actividad C1 - UD4</h2>
+                <p id="numTarjetas">Nº de tarjetas: </p>
+                <div id="formulario-inicio">
+                    <form>
+                        <label>
+                            Cambiar el nombre de la página (h1):
+                            <input type="text" id="nuevoTitulo">
+                        </label>
+                        <button type="button" id="btnCambio">Enviar</button>
+                    </form>
+                </div>
+                <br>
+                <button type="button" id="btnColor">Cambiar fondo</button>
+                <button type="button" id="btnReiniciar">Formato inicial</button>
+            </div>
+            
+            <hr>
+            <div id="c2_ud4" class="actividadesUD4">
+                <h2>Actividad C2 - UD4</h2>
+                <p>Contador de clicks: <span id="clicks">0</span></p>
+                <p>Has tocado el cuadrado <span id="contCuadrado">0 veces</span></p>
+                <div id="cuadrado">
+                    <p>Cuadrado</p>
+                </div>
+                <p>
+                    Mouseover se utiliza cuando se requiere ejecutar lógica (como cargar, mostrar y registrar interacciones) 
+                    sobre un elemento más allá de utilizar solamente estilos, que es lo que hace :hover.
+                </p>
+                <button id="btn">Click</button>
+            </div>
+
+            <hr>
+            <div id="c3_ud4" class="actividadesUD4">
+                <h2>Actividad C3 - UD4</h2>
+                <button class="btn-hamburguesa">☰</button>
+                <nav class="menu">
+                    <p><a href="#inicio">Inicio</a></p>
+                    <p><a href="#servicios">Servicios</a></p>
+                    <p><a href="#contacto">Contacto</a></p>
+                </nav>
+            </div>
+            
+            <hr>
+            <div id="c4_ud4" class="actividadesUD4">
+                <h2>Actividad C4 - UD4</h2>
+                <h3>Preguntas frecuentes</h3>
+                <details>
+                    <summary>¿Qué contiene esta página?</summary>
+                    <p>Contiene las actividades de la UD3 y UD4</p>
+                </details>
+                <details>
+                    <summary>¿Donde se puede ver encontrar?</summary>
+                    <p>En la página de <a href="https://github.com/YaraaaBayas/DIW/tree/main/ActividadC3">GitHub</a></p>
+                </details>
+                <details>
+                    <summary>¿Qué actividad es esta?</summary>
+                    <p>La actividad C4 de la unidad 4</p>
+                </details>
+            </div>
+            
+        </main>
+
+        <footer>
+            <p>© 2026 Mi página web. Todos los derechos reservados.</p>
+            <p><a href="#">Aviso legal</a> · <a href="#">Política de privacidad</a></p>
+        </footer>
+        </div>
+
+        <script src="js/app.js" defer></script>
+</body>
+</html>

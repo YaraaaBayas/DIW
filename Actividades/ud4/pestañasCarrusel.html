@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Actividad C5 - UD4</title>
+    <link rel="stylesheet" href="../estilosGenerales.css">
+    <link rel="stylesheet" href="estilos/pestañasCarrusel.css">
+</head>
+<body>
+    <div class="contenedor">
+        <header>
+            <div class="encabezado-header-izq">
+                <img src="../mi_logo.webp" class="logo">
+                <h1>Mi página web</h1>
+            </div>
+            <div class="encabezado-header-der">
+                <div><a href="https://www.elmundo.es/">El Mundo</a></div>
+                <div><a href="https://elpais.com/">El País</a></div>
+                <div><a href="https://okdiario.com/">Ok Diario</a></div>
+                <div><a href="https://www.europapress.es/">Europa Press</a></div>
+            </div>
+        </header>
+
+        <aside class="lateral">
+            <h3>Menú lateral</h3>
+            <ul>
+                <li><a href="../miPagina.html"> > Volver a la página principal</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <div id="c5_ud4" class="actividadesUD4">
+                <h3>Pestañas</h3>
+                <div class="tabs">
+                    <button class="tab activa" data-tab="info">Información</button>
+                    <button class="tab" data-tab="opiniones">Opiniones</button>
+                </div>
+                <div id="info" class="panel-tab visible">
+                    Contenido de información…
+                </div>
+                <div id="opiniones" class="panel-tab">
+                    Contenido de opiniones…
+                </div>
+        
+                <br>
+                <div>
+                    <div class="carrusel">
+                        <img src="img/foto1UD4.jpg" alt="Fotografía desde una ventana de una cafetería" class="imagenes">
+                    </div>
+                    <button class=".btn-anterior">Volver</button>
+                    <button class=".btn-siguiente">Siguiente</button>
+                </div>
+            </div>
+            
+        </main>
+
+        <footer>
+            <p>© 2026 Mi página web. Todos los derechos reservados.</p>
+            <p><a href="#">Aviso legal</a> · <a href="#">Política de privacidad</a></p>
+        </footer>
+        </div>
+
+        <script src="js/app.js" defer></script>
+</body>
+</html>
