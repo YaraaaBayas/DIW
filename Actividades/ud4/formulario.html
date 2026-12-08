@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Actividad C6 - UD4</title>
+    <link rel="stylesheet" href="../estilosGenerales.css">
+    <link rel="stylesheet" href="estilos/formulario.css">
+</head>
+<body>
+    <div class="contenedor">
+        <header>
+            <div class="encabezado-header-izq">
+                <img src="../mi_logo.webp" class="logo">
+                <h1>Mi página web</h1>
+            </div>
+            <div class="encabezado-header-der">
+                <div><a href="https://www.elmundo.es/">El Mundo</a></div>
+                <div><a href="https://elpais.com/">El País</a></div>
+                <div><a href="https://okdiario.com/">Ok Diario</a></div>
+                <div><a href="https://www.europapress.es/">Europa Press</a></div>
+            </div>
+        </header>
+
+        <aside class="lateral">
+            <h3>Menú lateral</h3>
+            <ul>
+                <li><a href="../miPagina.html"> > Volver a la página principal</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <h2>Actividad C6 - UD4</h2>
+            <div class="actividadC6_ud4">
+                <form>
+                    <div id="formulario">
+                        <div id="contenido">
+                            <label id="label-nombre">
+                                Nombre: <span id="error-nombre" class="error"></span>
+                                <br><input type="text" id="nombre" required minlength="3">
+                            </label>
+                            <label id="label-apellidos">
+                                Apellidos: <span id="error-apellidos" class="error"></span>
+                                <br><input type="text" id="apellidos" required minlength="4">
+                            </label>
+                            <label id="label-email">
+                                Email: <span id="error-email" class="error"></span>
+                                <br><input type="email" id="email" required minlength="12" maxlength="30">
+                            </label>
+                            <label id="label-mensaje">
+                                Mensaje: <span id="error-mensaje" class="error"></span>
+                                <br><textarea id="mensaje" rows="3" required minlength="5"></textarea>
+                            </label>
+                        </div>
+
+                        <div id="btn">
+                            <button type="submit">Enviar</button>
+                            <br><button type="reset">Borrar</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            
+        </main>
+
+        <footer>
+            <p>© 2026 Mi página web. Todos los derechos reservados.</p>
+            <p><a href="#">Aviso legal</a> · <a href="#">Política de privacidad</a></p>
+        </footer>
+        </div>
+
+        <script src="js/formulario.js" defer></script>
+</body>
+</html>
