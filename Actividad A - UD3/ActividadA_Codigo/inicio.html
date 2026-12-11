@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorpresas Hogareñas</title>
+    <link rel="stylesheet" href="css/estructura.css">
+    <link rel="stylesheet" href="css/moodBoard.css">
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="contenido">
+        <nav class="menu">
+            <div id="encabezado-nav">
+                <div>
+                    <button type="button" id="menu-btn">☰ MENÚ</button>
+                    <div id="menu-contenido" class="desplegable">
+                        <details>
+                            <summary>¿Quién gestiona la página?</summary>
+                            <p>Una estudiante de 2º DAW para el trabajo de Diseño de Interfaces.</p>
+                        </details>
+                        <details>
+                            <summary>¿De qué trata la página?</summary>
+                            <p>Una web dedicada a colaborar, vender y distribuir productos de diversas tiendas físicas.</p>
+                        </details>
+                        <details>
+                            <summary>GitHub</summary>
+                            <p><a href="#">Repositorio del proyecto</a></p>
+                        </details>
+                    </div>
+                </div>
+                <a href="inicio.html" class="logo"><span>Sorpresas Hogareñas</span></a>
+            </div>
+            <div id="cuerpo-nav">
+                <ul>
+                    <li><a href="tienda.html">Tiendas</a></li>
+                    <li><a href="favoritos.html" class="englobados" aria-label="Favoritos">♡</a></li>
+                    <li><a href="cesta.html" class="englobados" aria-label="Cesta">🛒</a></li>
+                    <li><a href="cuentaPersonal.html" class="englobados" aria-label="Cuenta personal">➜]</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <h1>Sorpresas Hogareñas</h1>
+            <p>¡Encuentra el regalo indicado!</p>
+            <div class="buscador-contenedor">
+                <input type="text" id="buscador" placeholder="Buscar productos...">
+            </div>
+        </header>
+
+        <main>
+            <div class="main-header">
+                <h2>Productos Destacados</h2>
+                <button type="button" class="filtros" id="btn-filtros">FILTROS</button>
+            </div>
+
+            <div id="panel-filtros" class="panel-filtros">
+                <label for="ordenar-por">Ordenar por:</label>
+                <select id="ordenar-por">
+                    <option>Destacados</option>
+                    <option>Menor precio</option>
+                    <option>Mayor precio</option>
+                </select>
+
+                <label for="filtro-color">Color:</label>
+                <select id="filtro-color">
+                    <option>Todos</option>
+                    <option>Marrón</option>
+                    <option>Plateado</option>
+                    <option>Natural</option>
+                </select>
+            </div>
+
+            <section id="catalogo">
+                <article class="producto">
+                    <div class="tarjeta-interior">
+                        <div class="cara-tarjeta cara-frontal">
+                            <div>
+                                <h3>Caja de bombones</h3>
+                                <img src="img/cajaBombones.jpg" alt="Caja de bombones artesanales" class="img-producto">
+                                <p>Precio: 12 €</p>
+                            </div>
+                            <button type="button" class="detalles boton-girar">Ver detalles</button>
+                        </div>
+                        <div class="cara-tarjeta cara-trasera">
+                            <div>
+                                <h3>Caja de bombones</h3>
+                                <p>Dueño de la foto: Olenka Pasichnyk (Pexels)</p>
+                                <p>Stock: 18 unidades</p>
+                            </div>
+                            <div class="botones-trasera">
+                                <a href="favoritos.html" class="boton-secundario">Añadir a favoritos</a>
+                                <a href="cesta.html" class="boton-secundario">Añadir al carrito</a>
+                                <button type="button" class="detalles boton-girar">Volver</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="producto">
+                    <div class="tarjeta-interior">
+                        <div class="cara-tarjeta cara-frontal">
+                            <div>
+                                <h3>Reloj personalizado con grabado especial</h3>
+                                <img src="img/reloj.jpg" alt="Reloj de pulsera personalizado con grabado" class="img-producto">
+                                <p>Precio: 80 €</p>
+                            </div>
+                            <button type="button" class="detalles boton-girar">Ver detalles</button>
+                        </div>
+                        <div class="cara-tarjeta cara-trasera">
+                            <div>
+                                <h3>Reloj personalizado</h3>
+                                <p>Dueño de la foto: Banco libre (ver créditos)</p>
+                                <p>Stock: 7 unidades</p>
+                            </div>
+                            <div class="botones-trasera">
+                                <a href="favoritos.html" class="boton-secundario">Añadir a favoritos</a>
+                                <a href="cesta.html" class="boton-secundario">Añadir al carrito</a>
+                                <button type="button" class="detalles boton-girar">Volver</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="producto">
+                    <div class="tarjeta-interior">
+                        <div class="cara-tarjeta cara-frontal">
+                            <div>
+                                <h3>Canasta de regalo</h3>
+                                <img
+                                    src="img/canastaRegalo-200.jpg"
+                                    srcset="img/canastaRegalo-200.jpg 200w, img/canastaRegalo-400.jpg 400w, img/canastaRegalo-600.jpg 600w"
+                                    alt="Canasta de regalo surtida para el hogar"
+                                    class="img-producto">
+                                <p>Precio: 45 €</p>
+                            </div>
+                            <button type="button" class="detalles boton-girar">Ver detalles</button>
+                        </div>
+                        <div class="cara-tarjeta cara-trasera">
+                            <div>
+                                <h3>Canasta de regalo</h3>
+                                <p>Dueño de la foto: Banco libre (ver créditos)</p>
+                                <p>Stock: 12 unidades</p>
+                            </div>
+                            <div class="botones-trasera">
+                                <a href="favoritos.html" class="boton-secundario">Añadir a favoritos</a>
+                                <a href="cesta.html" class="boton-secundario">Añadir al carrito</a>
+                                <button type="button" class="detalles boton-girar">Volver</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-izquierdo">
+                <p>© 2026 Sorpresas Hogareñas. Todos los derechos reservados.</p>
+                <p><a href="#">Aviso legal</a> · <a href="#">Política de privacidad</a></p>
+                <p>
+                    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                        <img style="border:0;width:88px;height:31px"
+                            src="https://jigsaw.w3.org/css-validator/images/vcss"
+                            alt="¡CSS Válido!" />
+                    </a>
+                    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                        <img style="border:0;width:88px;height:31px"
+                            src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+                            alt="¡CSS Válido!" />
+                    </a>
+                </p>
+            </div>
+            <div class="footer-derecho">
+                <p>Redes Sociales</p>
+                <a href="https://www.instagram.com/"><img src="img/instagram.png" alt="Icono de Instagram"></a>
+                <a href="https://www.facebook.com/"><img src="img/facebook.png" alt="Icono de Facebook"></a>
+                <a href="https://x.com/"><img src="img/twitter.png" alt="Icono de X"></a>
+                <a href="https://www.youtube.com/"><img src="img/youtube.png" alt="Icono de YouTube"></a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/estructura.js" defer></script>
+</body>
+</html>

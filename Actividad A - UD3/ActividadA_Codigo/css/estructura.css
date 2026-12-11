@@ -1,0 +1,213 @@
+html {
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+    padding-top: 70px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#contenido {
+    flex: 1;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "cabecera cabecera"
+        "contenido contenido"
+        "pie pie";
+}
+
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    z-index: 1000;
+}
+
+#encabezado-nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#encabezado-nav > div {
+    position: relative;
+}
+
+#cuerpo-nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.englobados {
+    padding: 5px 8px;
+}
+
+.desplegable {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    width: 260px;
+    padding: 12px;
+    z-index: 1100;
+}
+
+.desplegable.abierto {
+    display: block;
+}
+
+header {
+    grid-area: cabecera;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.buscador-contenedor {
+    margin-top: 15px;
+}
+
+#buscador {
+    padding: 8px 12px;
+    width: 50%;
+}
+
+main {
+    grid-area: contenido;
+    padding: 30px;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.filtros {
+    padding: 8px 15px;
+}
+
+.panel-filtros {
+    display: none;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.panel-filtros.abierto {
+    display: flex;
+}
+
+#catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.producto {
+    width: 260px;
+    min-height: 360px;
+    perspective: 1000px;
+}
+
+.tarjeta-interior {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    transition: transform 0.6s ease;
+    transform-style: preserve-3d;
+}
+
+.producto.volteada .tarjeta-interior {
+    transform: rotateY(180deg);
+}
+
+.cara-tarjeta {
+    position: absolute;
+    inset: 0;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.cara-trasera {
+    transform: rotateY(180deg);
+}
+
+.botones-trasera {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mensaje-vacio {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 24px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 380px;
+    padding: 20px;
+}
+
+.formulario label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.formulario input {
+    padding: 8px 10px;
+}
+
+.zona-multimedia {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+}
+
+footer {
+    grid-area: pie;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+footer a {
+    padding: 3px;
+}
+
+h1 {
+    margin: 0 0 10px 0;
+}

@@ -1,0 +1,107 @@
+body {
+    background-color: #555B6E;
+    color: #FFFFFF;
+    font-family: 'Gentium Book Plus', serif;
+}
+
+.menu {
+    background-color: #312F2F;
+}
+
+button#menu-btn {
+    color: #FFFFFF;
+}
+
+#cuerpo-nav a {
+    color: #FFFFFF;
+}
+
+#cuerpo-nav a:hover {
+    color: #B69EBD;
+}
+
+.logo {
+    font-family: 'Alfa Slab One', serif;
+    color: #FFFFFF;
+}
+
+.englobados {
+    color: #B69EBD !important;
+}
+
+.desplegable {
+    background-color: #312F2F;
+    color: #FFFFFF;
+    border: 1px solid #B69EBD;
+}
+
+.desplegable a {
+    color: #B69EBD;
+}
+
+header {
+    background-color: #B69EBD;
+    color: #312F2F;
+}
+
+main {
+    background-color: #FFFFFF;
+    color: #312F2F;
+}
+
+.filtros {
+    background-color: #555B6E;
+    color: #FFFFFF;
+}
+
+.panel-filtros {
+    background-color: #f4f1f7;
+    border: 1px solid #B69EBD;
+}
+
+.cara-tarjeta {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+}
+
+.detalles,
+.boton-secundario {
+    background-color: #555B6E;
+    color: #FFFFFF;
+}
+
+.detalles:hover,
+.boton-secundario:hover {
+    background-color: #312F2F;
+}
+
+.mensaje-vacio,
+.formulario{
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+}
+
+.aviso-error {
+    color: #a61c1c;
+}
+
+.aviso-correcto {
+    color: #1e6b38;
+}
+
+footer {
+    background-color: #312F2F;
+    color: #FFFFFF;
+}
+
+footer a {
+    color: #FFFFFF;
+}
+
+footer a:hover {
+    color: #B69EBD;
+}
+
+h1, h2, h3 {
+    font-family: 'Alfa Slab One', serif;
+}

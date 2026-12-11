@@ -1,0 +1,124 @@
+button#menu-btn {
+    background: transparent;
+    border: 1px solid #FFFFFF;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#cuerpo-nav a,
+.logo,
+footer a {
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 1.2rem;
+}
+
+.englobados {
+    border: 1px solid #B69EBD;
+    border-radius: 50%;
+}
+
+.desplegable,
+.panel-filtros,
+.mensaje-vacio,
+.formulario {
+    border-radius: 6px;
+}
+
+.desplegable details {
+    margin-bottom: 8px;
+}
+
+.desplegable summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+header.hero {
+    background-image: url("../img/fondoHeader.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#buscador {
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.filtros,
+.panel-filtros select,
+.formulario input {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.filtros {
+    border: none;
+    cursor: pointer;
+}
+
+.panel-filtros select {
+    padding: 6px 10px;
+}
+
+.producto {
+    animation: resaltar 0.6s ease-out;
+}
+
+@keyframes resaltar {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cara-tarjeta {
+    border-radius: 6px;
+}
+
+.img-producto {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    align-self: center;
+    border-radius: 4px;
+}
+
+.detalles,
+.boton-secundario {
+    display: inline-block;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.detalles:hover,
+.boton-secundario:hover {
+    transform: translateY(-1px);
+}
+
+.aviso-error,
+.aviso-correcto {
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+p {
+    font-size: 1.1rem;
+    font-weight: bolder;
+}
