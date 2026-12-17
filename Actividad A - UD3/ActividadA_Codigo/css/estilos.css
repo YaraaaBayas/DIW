@@ -48,6 +48,14 @@ header.hero {
     border: 1px solid #ccc;
 }
 
+#boton-buscar {
+    border: 1px solid #312F2F;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
 .filtros,
 .panel-filtros select,
 .formulario input {
