@@ -39,6 +39,16 @@ button#menu-btn {
     color: #B69EBD;
 }
 
+#boton-buscar {
+    background-color: #312F2F;
+    color: #FFFFFF;
+}
+
+#boton-buscar:hover {
+    background-color: #555B6E;
+    color: #B69EBD;
+}
+
 header {
     background-color: #B69EBD;
     color: #312F2F;
