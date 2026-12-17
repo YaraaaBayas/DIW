@@ -81,11 +81,21 @@ header {
 
 .buscador-contenedor {
     margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
 }
 
 #buscador {
     padding: 8px 12px;
     width: 50%;
+    min-width: 200px;
+}
+
+#boton-buscar {
+    padding: 8px 16px;
 }
 
 main {
