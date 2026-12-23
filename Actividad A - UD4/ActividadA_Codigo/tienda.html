@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorpresas Hogareñas - Tiendas</title>
+    <link rel="stylesheet" href="css/estructura.css">
+    <link rel="stylesheet" href="css/moodBoard.css">
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="contenido">
+        <nav class="menu">
+            <div id="encabezado-nav">
+                <div>
+                    <button type="button" id="menu-btn" aria-expanded="false" aria-controls="menu-contenido">☰ MENÚ</button>
+                    <div id="menu-contenido" class="desplegable">
+                        <details>
+                            <summary>¿Quién gestiona la página?</summary>
+                            <p>Una estudiante de 2º DAW para el trabajo de Diseño de Interfaces.</p>
+                        </details>
+                        <details>
+                            <summary>¿De qué trata la página?</summary>
+                            <p>Una web dedicada a colaborar, vender y distribuir productos de diversas tiendas físicas.</p>
+                        </details>
+                        <details>
+                            <summary>GitHub</summary>
+                            <p><a href="#">Repositorio del proyecto</a></p>
+                        </details>
+                    </div>
+                </div>
+                <a href="inicio.html" class="logo"><span>Sorpresas Hogareñas</span></a>
+            </div>
+            <div id="cuerpo-nav">
+                <ul>
+                    <li><a href="inicio.html">Inicio</a></li>
+                    <li><a href="tienda.html">Tiendas</a></li>
+                    <li><a href="favoritos.html" class="englobados" aria-label="Favoritos">♡ <span class="contador" id="contador-favoritos">0</span></a></li>
+                    <li><a href="cesta.html" class="englobados" aria-label="Cesta">🛒 <span class="contador" id="contador-cesta">0</span></a></li>
+                    <li><a href="cuentaPersonal.html" class="englobados" aria-label="Cuenta personal">➜]</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <header>
+            <h1>Nuestras tiendas</h1>
+            <p>Conoce nuestras tiendas colaboradoras.</p>
+        </header>
+
+        <main>
+            <section class="intro-tiendas">
+                <h2>Tiendas físicas que colaboran con nosotras</h2>
+                <div class="zona-multimedia">
+                    <video controls width="650" poster="video/miniatura.jpg">
+                        <source src="video/tiendas1.mp4" type="video/mp4">
+                        <source src="video/tiendas2.webm" type="video/webm">
+                        Tu navegador no soporta el elemento del vídeo.
+                    </video>
+                </div>
+                <p>Sorpresas Hogareñas reúne productos de tiendas físicas de barrio y de marcas conocidas para que puedas regalar sin recorrer media ciudad: eliges aquí, y recoges en la tienda más cercana o te lo envían a casa. Busca una tienda por su nombre o por lo que vende.</p>
+                <div class="buscador-contenedor">
+                    <label for="buscador-tiendas">Buscar tienda:</label>
+                    <input type="text" id="buscador-tiendas" placeholder="Ej. Lego, dulces, flores...">
+                </div>
+                <p id="estado-tiendas" class="sin-resultados">Cargando tiendas…</p>
+                <p id="sin-tiendas" class="sin-resultados" hidden>Ninguna tienda coincide con tu búsqueda.</p>
+                <div id="lista-tiendas" class="lista-tiendas"></div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-izquierdo">
+                <p>© 2026 Sorpresas Hogareñas. Todos los derechos reservados.</p>
+                <p><a href="#">Aviso legal</a> · <a href="#">Política de privacidad</a></p>
+            </div>
+            <div class="footer-derecho">
+                <p>Redes Sociales</p>
+                <a href="https://www.instagram.com/"><img src="img/instagram.png" alt="Icono de Instagram"></a>
+                <a href="https://www.facebook.com/"><img src="img/facebook.png" alt="Icono de Facebook"></a>
+                <a href="https://x.com/"><img src="img/twitter.png" alt="Icono de X"></a>
+                <a href="https://www.youtube.com/"><img src="img/youtube.png" alt="Icono de YouTube"></a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/app.js" defer></script>
+</body>
+</html>

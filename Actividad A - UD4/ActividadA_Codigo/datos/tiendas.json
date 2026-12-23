@@ -1,0 +1,58 @@
+[
+  {
+    "nombre": "Lego Store",
+    "categoria": "Juguetes y construcción",
+    "descripcion": "Sets de construcción y ediciones especiales para regalar a peques y a fans adultos.",
+    "direccion": "Centro comercial, planta baja",
+    "entrega": "Recogida hoy o envío a domicilio"
+  },
+  {
+    "nombre": "Dulce Barrio",
+    "categoria": "Dulces y bombones",
+    "descripcion": "Bombones artesanales y cajas listas para aniversarios y cumpleaños.",
+    "direccion": "Calle Mayor 12 (a 600 m)",
+    "entrega": "Recogida hoy"
+  },
+  {
+    "nombre": "Juguetes Luna",
+    "categoria": "Juguetes y peluches",
+    "descripcion": "Peluches, juegos de mesa y juguetes educativos de tienda de barrio.",
+    "direccion": "Plaza del Mercado 3 (a 400 m)",
+    "entrega": "Recogida hoy o envío a domicilio"
+  },
+  {
+    "nombre": "Obrador La Espiga",
+    "categoria": "Dulces y repostería",
+    "descripcion": "Galletas y dulces hechos en obrador local, en cajas metálicas reutilizables.",
+    "direccion": "Calle del Horno 8",
+    "entrega": "Recogida hoy"
+  },
+  {
+    "nombre": "Relojería Centro",
+    "categoria": "Accesorios",
+    "descripcion": "Relojes y pulseras con grabado personalizado en el momento.",
+    "direccion": "Avenida Central 21",
+    "entrega": "Recogida en 2 días (grabado incluido)"
+  },
+  {
+    "nombre": "Floristería Jardín",
+    "categoria": "Flores y hogar",
+    "descripcion": "Ramos frescos y de flores secas, velas aromáticas y detalles para casa.",
+    "direccion": "Calle de las Flores 5",
+    "entrega": "Envío a domicilio en 24 h"
+  },
+  {
+    "nombre": "Mercado Hogareño",
+    "categoria": "Hogar y canastas",
+    "descripcion": "Canastas de regalo surtidas con productos de tiendas del barrio.",
+    "direccion": "Mercado municipal, puesto 14",
+    "entrega": "Envío a domicilio en 24 h"
+  },
+  {
+    "nombre": "Papelería Tinta",
+    "categoria": "Papelería y marcos",
+    "descripcion": "Marcos de madera, tarjetas y papel de regalo para rematar cualquier sorpresa.",
+    "direccion": "Calle de la Escuela 2",
+    "entrega": "Recogida hoy"
+  }
+]

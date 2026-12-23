@@ -1,0 +1,284 @@
+.zona-carrusel {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.carrusel .imagenes {
+    display: none;
+    width: 500px;
+    max-width: 100%;
+    margin: 0 auto;
+    border-radius: 6px;
+}
+
+.carrusel .imagenes.activa {
+    display: block;
+}
+
+.botones-carrusel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.tab {
+    padding: 8px 16px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    background: #dfdfdf;
+}
+
+.tab.activa {
+    background: white;
+    font-weight: bold;
+}
+
+.panel-tab {
+    display: none;
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+    background: white;
+}
+
+.panel-tab.visible {
+    display: block;
+}
+
+button#menu-btn {
+    background: transparent;
+    border: 1px solid #FFFFFF;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#cuerpo-nav a,
+.logo,
+footer a {
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 1.2rem;
+}
+
+.englobados {
+    border: 1px solid #B69EBD;
+    border-radius: 0.6pc;
+}
+
+.desplegable,
+.panel-filtros,
+.mensaje-vacio,
+.formulario {
+    border-radius: 6px;
+}
+
+.desplegable details {
+    margin-bottom: 8px;
+}
+
+.desplegable summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+header.hero {
+    background-image: url("../img/fondoHeader.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#buscador {
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+#boton-buscar {
+    border: 1px solid #312F2F;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.filtros,
+.panel-filtros select,
+.formulario input {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.filtros {
+    border: none;
+    cursor: pointer;
+}
+
+.panel-filtros select {
+    padding: 6px 10px;
+}
+
+.producto {
+    animation: resaltar 0.6s ease-out;
+}
+
+@keyframes resaltar {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cara-tarjeta {
+    border-radius: 6px;
+}
+
+.img-producto {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    align-self: center;
+    border-radius: 4px;
+}
+
+.detalles,
+.boton-secundario {
+    display: inline-block;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.detalles:hover,
+.boton-secundario:hover {
+    transform: translateY(-1px);
+}
+
+.aviso-error,
+.aviso-correcto {
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+p {
+    font-size: 1.1rem;
+    font-weight: bolder;
+}
+
+.pestana {
+    border: 1px solid #555B6E;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    color: #312F2F;
+    font-weight: bold;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.pestana:hover {
+    background-color: #f4f1f7;
+}
+
+.pestana.activa {
+    background-color: #555B6E;
+    color: #FFFFFF;
+}
+
+.mensaje-error {
+    color: #a61c1c;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.formulario input.campo-error {
+    border: 2px solid #a61c1c;
+}
+
+.contador {
+    background-color: #B69EBD;
+    color: #312F2F;
+    border-radius: 50%;
+    padding: 0 6px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.etiqueta-categoria {
+    color: #555B6E;
+}
+
+.stock-producto {
+    color: #1e6b38;
+}
+
+.stock-producto.agotado {
+    color: #a61c1c;
+}
+
+.boton-favorito.activa {
+    background-color: #B69EBD;
+    color: #312F2F;
+}
+
+button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.fila-compra {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.aviso-accion {
+    color: #1e6b38;
+    font-weight: bold;
+}
+
+.chip-filtro {
+    background-color: #555B6E;
+    color: #FFFFFF;
+}
+
+.chip-x {
+    background-color: #FFFFFF;
+    color: #312F2F;
+}
+
+.chip-x:hover {
+    background-color: #B69EBD;
+}
+
+.tarjeta-tienda {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    border-top: 4px solid #555B6E;
+}
+
+.boton-enlace {
+    color: #555B6E;
+}
+
+.boton-enlace:hover {
+    color: #312F2F;
+}
+
+header.hero {
+    background-image: linear-gradient(rgba(49, 47, 47, 0.72), rgba(49, 47, 47, 0.72)), url("../img/fondoHeader.jpeg");
+    color: #FFFFFF;
+}

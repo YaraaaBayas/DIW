@@ -1,0 +1,12 @@
+[
+  {
+    "nombre": "ejemplo",
+    "correo": "ejemplo1@correo.com",
+    "contrasena": "12345678"
+  },
+  {
+    "nombre": "Yara",
+    "correo": "yarabayas@correo.com",
+    "contrasena": "12345678"
+  }
+]

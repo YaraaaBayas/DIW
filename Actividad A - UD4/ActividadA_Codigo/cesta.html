@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorpresas Hogareñas - Cesta</title>
+    <link rel="stylesheet" href="css/estructura.css">
+    <link rel="stylesheet" href="css/moodBoard.css">
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="contenido">
+        <nav class="menu">
+            <div id="encabezado-nav">
+                <div>
+                    <button type="button" id="menu-btn" aria-expanded="false" aria-controls="menu-contenido">☰ MENÚ</button>
+                    <div id="menu-contenido" class="desplegable">
+                        <details>
+                            <summary>¿Quién gestiona la página?</summary>
+                            <p>Una estudiante de 2º DAW para el trabajo de Diseño de Interfaces.</p>
+                        </details>
+                        <details>
+                            <summary>¿De qué trata la página?</summary>
+                            <p>Una web dedicada a colaborar, vender y distribuir productos de diversas tiendas físicas.</p>
+                        </details>
+                        <details>
+                            <summary>GitHub</summary>
+                            <p><a href="#">Repositorio del proyecto</a></p>
+                        </details>
+                    </div>
+                </div>
+                <a href="inicio.html" class="logo"><span>Sorpresas Hogareñas</span></a>
+            </div>
+            <div id="cuerpo-nav">
+                <ul>
+                    <li><a href="inicio.html">Inicio</a></li>
+                    <li><a href="tienda.html">Tiendas</a></li>
+                    <li><a href="favoritos.html" class="englobados" aria-label="Favoritos">♡ <span class="contador" id="contador-favoritos">0</span></a></li>
+                    <li><a href="cesta.html" class="englobados" aria-label="Cesta">🛒 <span class="contador" id="contador-cesta">0</span></a></li>
+                    <li><a href="cuentaPersonal.html" class="englobados" aria-label="Cuenta personal">➜]</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <header>
+            <h1>Tu Cesta</h1>
+            <p>Revisa los regalos seleccionados antes de continuar.</p>
+        </header>
+
+        <main>
+            <div class="mensaje-vacio" id="cesta-vacia">
+                <h2>Cesta vacía</h2>
+                <p>No hay productos todavía en tu cesta.</p>
+                <a href="inicio.html" class="detalles">Explorar productos</a>
+            </div>
+            <section id="zona-cesta" hidden>
+                <ul id="lista-cesta" class="lista-compra"></ul>
+                <p class="total-cesta">Total: <strong id="total-cesta">0 €</strong></p>
+                <button type="button" class="boton-secundario" id="vaciar-cesta">Vaciar cesta</button>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-izquierdo">
+                <p>© 2026 Sorpresas Hogareñas. Todos los derechos reservados.</p>
+                <p><a href="#">Aviso legal</a> · <a href="#">Política de privacidad</a></p>
+                <p>
+                    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                        <img style="border:0;width:88px;height:31px"
+                            src="https://jigsaw.w3.org/css-validator/images/vcss"
+                            alt="¡CSS Válido!" />
+                    </a>
+                    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                        <img style="border:0;width:88px;height:31px"
+                            src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+                            alt="¡CSS Válido!" />
+                    </a>
+                </p>
+            </div>
+            <div class="footer-derecho">
+                <p>Redes Sociales</p>
+                <a href="https://www.instagram.com/"><img src="img/instagram.png" alt="Icono de Instagram"></a>
+                <a href="https://www.facebook.com/"><img src="img/facebook.png" alt="Icono de Facebook"></a>
+                <a href="https://x.com/"><img src="img/twitter.png" alt="Icono de X"></a>
+                <a href="https://www.youtube.com/"><img src="img/youtube.png" alt="Icono de YouTube"></a>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="js/app.js" defer></script>
+</body>
+</html>
